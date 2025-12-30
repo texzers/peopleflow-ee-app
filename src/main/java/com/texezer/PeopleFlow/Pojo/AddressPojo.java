@@ -1,0 +1,64 @@
+package com.texezer.PeopleFlow.Pojo;
+
+public class AddressPojo {
+    private Integer doorNumber;
+
+    private String street;
+
+    private String area;
+
+    private String district;
+
+    private Integer pinCode;
+
+    public AddressPojo() {
+    }
+
+    public AddressPojo(Integer doorNumber, String street, String area, String district, Integer pinCode) {
+        this.doorNumber = doorNumber;
+        this.street = street;
+        this.area = area;
+        this.district = district;
+        this.pinCode = pinCode;
+    }
+
+    public Integer getDoorNumber() {
+        return doorNumber;
+    }
+
+    public void setDoorNumber(Integer doorNumber) {
+        this.doorNumber = doorNumber;
+    }
+
+    public String getStreet() {
+        return street;
+    }
+
+    public void setStreet(String street) {
+        this.street = street;
+    }
+
+    public String getArea() {
+        return area;
+    }
+
+    public void setArea(String area) {
+        this.area = area;
+    }
+
+    public String getDistrict() {
+        return district;
+    }
+
+    public void setDistrict(String district) {
+        this.district = district;
+    }
+
+    public Integer getPinCode() {
+        return pinCode;
+    }
+
+    public void setPinCode(Integer pinCode) {
+        this.pinCode = pinCode;
+    }
+}
